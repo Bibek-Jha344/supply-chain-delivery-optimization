@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Supply Chain Delivery Optimization</title>
+  <style>
+    :root { --navy:#17365d; --blue:#4472c4; --orange:#ed7d31; --green:#70ad47; --gray:#f4f6f8; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:"Segoe UI",Arial,sans-serif; color:#243447; background:var(--gray); }
+    header { background:linear-gradient(120deg,var(--navy),#2f5597); color:white; padding:28px 5%; }
+    h1 { margin:0 0 6px; font-size:28px; }
+    header p { margin:0; opacity:.88; }
+    main { max-width:1180px; margin:auto; padding:24px 20px 40px; }
+    .kpis { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:14px; margin-bottom:22px; }
+    .card { background:white; border-radius:10px; padding:18px; box-shadow:0 3px 12px rgba(31,78,121,.10); }
+    .card strong { display:block; color:var(--navy); font-size:25px; margin-top:5px; }
+    .card span { color:#667788; font-size:13px; text-transform:uppercase; letter-spacing:.04em; }
+    .actions { display:flex; gap:12px; margin-bottom:22px; }
+    .actions a { background:var(--orange); color:white; text-decoration:none; padding:11px 16px; border-radius:6px; font-weight:600; }
+    .actions a.secondary { background:var(--blue); }
+    .charts { display:grid; grid-template-columns:1fr 1fr; gap:18px; }
+    figure { margin:0; background:white; border-radius:10px; padding:12px; box-shadow:0 3px 12px rgba(31,78,121,.10); }
+    figure.full { grid-column:1/-1; }
+    figure img { width:100%; height:auto; display:block; border-radius:5px; }
+    figcaption { padding:8px 4px 2px; font-weight:700; color:var(--navy); }
+    @media(max-width:800px) { .kpis{grid-template-columns:1fr 1fr}.charts{grid-template-columns:1fr}.figure.full{grid-column:auto} }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Supply Chain &amp; Delivery Delay Optimization</h1>
+    <p>Executive operations dashboard | 25,000 synthetic Indian metro deliveries</p>
+  </header>
+  <main>
+    <section class="kpis">
+      <div class="card"><span>Total Deliveries</span><strong>25,000</strong></div>
+      <div class="card"><span>Late Delivery Rate</span><strong>94.29%</strong></div>
+      <div class="card"><span>Average Delay</span><strong>36.76 min</strong></div>
+      <div class="card"><span>SLA Breach Cost</span><strong>₹486,047</strong></div>
+    </section>
+    <div class="actions">
+      <a href="outputs/Supply_Chain_Executive_Report.xlsx" download>Download Excel Report</a>
+      <a class="secondary" href="README.md">View Project Documentation</a>
+    </div>
+    <section class="charts">
+      <figure>
+        <img src="outputs/charts/late_delivery_rate_city_weather.png" alt="Late delivery rate by city and weather">
+        <figcaption>Late Delivery Rate by City &amp; Weather</figcaption>
+      </figure>
+      <figure>
+        <img src="outputs/charts/carrier_on_time_performance.png" alt="Carrier on-time performance">
+        <figcaption>Carrier On-Time Performance</figcaption>
+      </figure>
+      <figure class="full">
+        <img src="outputs/charts/average_delay_dispatch_hour.png" alt="Average delay by dispatch hour">
+        <figcaption>Average Delay by Dispatch Hour</figcaption>
+      </figure>
+    </section>
+  </main>
+</body>
+</html>
