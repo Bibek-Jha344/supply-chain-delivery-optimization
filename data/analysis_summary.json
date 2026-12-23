@@ -1,0 +1,484 @@
+{
+  "total_deliveries": 25000,
+  "late_deliveries": 23573,
+  "late_delivery_rate": 0.94292,
+  "average_delay_mins": 36.75628,
+  "total_sla_breach_cost": 486047.3,
+  "hub_performance": [
+    {
+      "hub_city": "Bengaluru",
+      "deliveries": 5779,
+      "late_deliveries": 5450,
+      "late_rate": 0.9430697352483128,
+      "avg_delay_mins": 36.42858626059872,
+      "avg_sla_breach_cost": 19.451938051566014,
+      "total_sla_breach_cost": 112412.75
+    },
+    {
+      "hub_city": "Chennai",
+      "deliveries": 4202,
+      "late_deliveries": 3915,
+      "late_rate": 0.9316991908614946,
+      "avg_delay_mins": 34.99000475963827,
+      "avg_sla_breach_cost": 18.554426463588765,
+      "total_sla_breach_cost": 77965.7
+    },
+    {
+      "hub_city": "Delhi",
+      "deliveries": 5268,
+      "late_deliveries": 5024,
+      "late_rate": 0.9536826119969628,
+      "avg_delay_mins": 38.22801822323463,
+      "avg_sla_breach_cost": 20.30419703872437,
+      "total_sla_breach_cost": 106962.51
+    },
+    {
+      "hub_city": "Hyderabad",
+      "deliveries": 4297,
+      "late_deliveries": 3934,
+      "late_rate": 0.9155224575285082,
+      "avg_delay_mins": 31.58971375378171,
+      "avg_sla_breach_cost": 16.64799860367698,
+      "total_sla_breach_cost": 71536.45
+    },
+    {
+      "hub_city": "Mumbai",
+      "deliveries": 5454,
+      "late_deliveries": 5250,
+      "late_rate": 0.9625962596259626,
+      "avg_delay_mins": 41.11331133113311,
+      "avg_sla_breach_cost": 21.483294829482947,
+      "total_sla_breach_cost": 117169.89
+    }
+  ],
+  "carrier_scorecard": [
+    {
+      "carrier": "Bluedart",
+      "deliveries": 4999,
+      "on_time_rate": 0.09141828365673133,
+      "late_rate": 0.9085817163432687,
+      "avg_delay_mins": 30.494538907781557,
+      "total_sla_breach_cost": 81493.36
+    },
+    {
+      "carrier": "Delhivery",
+      "deliveries": 4982,
+      "on_time_rate": 0.032316338819751156,
+      "late_rate": 0.9676836611802488,
+      "avg_delay_mins": 39.113488558811724,
+      "total_sla_breach_cost": 102389.2
+    },
+    {
+      "carrier": "Dhl",
+      "deliveries": 4943,
+      "on_time_rate": 0.11430305482500502,
+      "late_rate": 0.885696945174995,
+      "avg_delay_mins": 28.811956301840986,
+      "total_sla_breach_cost": 76924.16
+    },
+    {
+      "carrier": "Ecomexpress",
+      "deliveries": 5063,
+      "on_time_rate": 0.021528737902429373,
+      "late_rate": 0.9784712620975706,
+      "avg_delay_mins": 44.26407268417934,
+      "total_sla_breach_cost": 115846.49
+    },
+    {
+      "carrier": "Unknown",
+      "deliveries": 100,
+      "on_time_rate": 0.010000000000000009,
+      "late_rate": 0.99,
+      "avg_delay_mins": 43.97,
+      "total_sla_breach_cost": 1989.09
+    },
+    {
+      "carrier": "Xpressbees",
+      "deliveries": 4913,
+      "on_time_rate": 0.027274577651129617,
+      "late_rate": 0.9727254223488704,
+      "avg_delay_mins": 40.84630571951964,
+      "total_sla_breach_cost": 107405.0
+    }
+  ],
+  "peak_hour_bottlenecks": [
+    {
+      "time_of_day_bucket": "Night",
+      "dispatch_hour": 0,
+      "deliveries": 1065,
+      "late_rate": 0.9230046948356807,
+      "avg_delay_mins": 32.687511737089196,
+      "total_sla_breach_cost": 19219.31
+    },
+    {
+      "time_of_day_bucket": "Night",
+      "dispatch_hour": 1,
+      "deliveries": 1050,
+      "late_rate": 0.9295238095238095,
+      "avg_delay_mins": 32.616190476190475,
+      "total_sla_breach_cost": 18359.37
+    },
+    {
+      "time_of_day_bucket": "Night",
+      "dispatch_hour": 2,
+      "deliveries": 1081,
+      "late_rate": 0.9222941720629048,
+      "avg_delay_mins": 30.25485661424607,
+      "total_sla_breach_cost": 16875.52
+    },
+    {
+      "time_of_day_bucket": "Night",
+      "dispatch_hour": 3,
+      "deliveries": 992,
+      "late_rate": 0.9112903225806451,
+      "avg_delay_mins": 30.59788306451613,
+      "total_sla_breach_cost": 16014.39
+    },
+    {
+      "time_of_day_bucket": "Night",
+      "dispatch_hour": 4,
+      "deliveries": 1005,
+      "late_rate": 0.9064676616915422,
+      "avg_delay_mins": 29.625572139303483,
+      "total_sla_breach_cost": 15945.25
+    },
+    {
+      "time_of_day_bucket": "Morning",
+      "dispatch_hour": 5,
+      "deliveries": 1047,
+      "late_rate": 0.9255014326647565,
+      "avg_delay_mins": 30.96313276026743,
+      "total_sla_breach_cost": 16932.53
+    },
+    {
+      "time_of_day_bucket": "Morning",
+      "dispatch_hour": 6,
+      "deliveries": 1019,
+      "late_rate": 0.9087340529931305,
+      "avg_delay_mins": 30.555544651619233,
+      "total_sla_breach_cost": 16333.96
+    },
+    {
+      "time_of_day_bucket": "Morning",
+      "dispatch_hour": 7,
+      "deliveries": 1046,
+      "late_rate": 0.9187380497131931,
+      "avg_delay_mins": 31.032504780114724,
+      "total_sla_breach_cost": 17778.87
+    },
+    {
+      "time_of_day_bucket": "Morning",
+      "dispatch_hour": 8,
+      "deliveries": 1077,
+      "late_rate": 0.9832869080779945,
+      "avg_delay_mins": 43.2322191272052,
+      "total_sla_breach_cost": 23432.31
+    },
+    {
+      "time_of_day_bucket": "Morning",
+      "dispatch_hour": 9,
+      "deliveries": 1016,
+      "late_rate": 0.9783464566929134,
+      "avg_delay_mins": 42.36574803149606,
+      "total_sla_breach_cost": 22276.9
+    },
+    {
+      "time_of_day_bucket": "Morning",
+      "dispatch_hour": 10,
+      "deliveries": 999,
+      "late_rate": 0.982982982982983,
+      "avg_delay_mins": 42.43053053053053,
+      "total_sla_breach_cost": 22396.22
+    },
+    {
+      "time_of_day_bucket": "Morning",
+      "dispatch_hour": 11,
+      "deliveries": 1023,
+      "late_rate": 0.9794721407624634,
+      "avg_delay_mins": 41.96021505376344,
+      "total_sla_breach_cost": 23470.93
+    },
+    {
+      "time_of_day_bucket": "Peak Afternoon",
+      "dispatch_hour": 12,
+      "deliveries": 1018,
+      "late_rate": 0.9086444007858546,
+      "avg_delay_mins": 30.952259332023576,
+      "total_sla_breach_cost": 16916.89
+    },
+    {
+      "time_of_day_bucket": "Peak Afternoon",
+      "dispatch_hour": 13,
+      "deliveries": 1093,
+      "late_rate": 0.9139981701738334,
+      "avg_delay_mins": 27.770173833485817,
+      "total_sla_breach_cost": 17062.75
+    },
+    {
+      "time_of_day_bucket": "Peak Afternoon",
+      "dispatch_hour": 14,
+      "deliveries": 1050,
+      "late_rate": 0.9133333333333333,
+      "avg_delay_mins": 29.41504761904762,
+      "total_sla_breach_cost": 15794.27
+    },
+    {
+      "time_of_day_bucket": "Peak Afternoon",
+      "dispatch_hour": 15,
+      "deliveries": 1081,
+      "late_rate": 0.9185938945420906,
+      "avg_delay_mins": 29.285106382978725,
+      "total_sla_breach_cost": 16219.93
+    },
+    {
+      "time_of_day_bucket": "Peak Afternoon",
+      "dispatch_hour": 16,
+      "deliveries": 992,
+      "late_rate": 0.9193548387096774,
+      "avg_delay_mins": 29.30252016129032,
+      "total_sla_breach_cost": 15907.91
+    },
+    {
+      "time_of_day_bucket": "Evening Rush",
+      "dispatch_hour": 17,
+      "deliveries": 1015,
+      "late_rate": 0.993103448275862,
+      "avg_delay_mins": 52.08413793103448,
+      "total_sla_breach_cost": 29325.19
+    },
+    {
+      "time_of_day_bucket": "Evening Rush",
+      "dispatch_hour": 18,
+      "deliveries": 1015,
+      "late_rate": 0.9970443349753695,
+      "avg_delay_mins": 52.47064039408867,
+      "total_sla_breach_cost": 27229.09
+    },
+    {
+      "time_of_day_bucket": "Evening Rush",
+      "dispatch_hour": 19,
+      "deliveries": 991,
+      "late_rate": 0.9868819374369324,
+      "avg_delay_mins": 51.303733602421794,
+      "total_sla_breach_cost": 25960.41
+    },
+    {
+      "time_of_day_bucket": "Evening Rush",
+      "dispatch_hour": 20,
+      "deliveries": 1077,
+      "late_rate": 0.9925719591457753,
+      "avg_delay_mins": 48.926833797585886,
+      "total_sla_breach_cost": 27338.62
+    },
+    {
+      "time_of_day_bucket": "Evening Rush",
+      "dispatch_hour": 21,
+      "deliveries": 1033,
+      "late_rate": 0.995159728944821,
+      "avg_delay_mins": 52.528267182962246,
+      "total_sla_breach_cost": 28438.53
+    },
+    {
+      "time_of_day_bucket": "Night",
+      "dispatch_hour": 22,
+      "deliveries": 1090,
+      "late_rate": 0.9238532110091743,
+      "avg_delay_mins": 32.165045871559634,
+      "total_sla_breach_cost": 18532.73
+    },
+    {
+      "time_of_day_bucket": "Night",
+      "dispatch_hour": 23,
+      "deliveries": 1125,
+      "late_rate": 0.9057777777777778,
+      "avg_delay_mins": 29.892177777777775,
+      "total_sla_breach_cost": 18285.42
+    }
+  ],
+  "weather_hub": [
+    {
+      "hub_city": "Bengaluru",
+      "weather_condition": "Clear",
+      "deliveries": 2889,
+      "late_rate": 0.8992731048805815,
+      "avg_delay_mins": 25.195811699550017
+    },
+    {
+      "hub_city": "Bengaluru",
+      "weather_condition": "Fog",
+      "deliveries": 487,
+      "late_rate": 0.9917864476386037,
+      "avg_delay_mins": 46.4299794661191
+    },
+    {
+      "hub_city": "Bengaluru",
+      "weather_condition": "Heavy Traffic",
+      "deliveries": 1012,
+      "late_rate": 0.9930830039525692,
+      "avg_delay_mins": 57.272430830039525
+    },
+    {
+      "hub_city": "Bengaluru",
+      "weather_condition": "Rain",
+      "deliveries": 1292,
+      "late_rate": 0.9829721362229102,
+      "avg_delay_mins": 41.25588235294118
+    },
+    {
+      "hub_city": "Bengaluru",
+      "weather_condition": "Unknown",
+      "deliveries": 99,
+      "late_rate": 0.9494949494949495,
+      "avg_delay_mins": 38.95353535353536
+    },
+    {
+      "hub_city": "Chennai",
+      "weather_condition": "Clear",
+      "deliveries": 2134,
+      "late_rate": 0.8758200562324273,
+      "avg_delay_mins": 22.990862230552953
+    },
+    {
+      "hub_city": "Chennai",
+      "weather_condition": "Fog",
+      "deliveries": 338,
+      "late_rate": 0.9970414201183432,
+      "avg_delay_mins": 45.906213017751476
+    },
+    {
+      "hub_city": "Chennai",
+      "weather_condition": "Heavy Traffic",
+      "deliveries": 751,
+      "late_rate": 0.9933422103861518,
+      "avg_delay_mins": 53.85246338215712
+    },
+    {
+      "hub_city": "Chennai",
+      "weather_condition": "Rain",
+      "deliveries": 908,
+      "late_rate": 0.987885462555066,
+      "avg_delay_mins": 43.02929515418502
+    },
+    {
+      "hub_city": "Chennai",
+      "weather_condition": "Unknown",
+      "deliveries": 71,
+      "late_rate": 0.9295774647887324,
+      "avg_delay_mins": 41.34366197183099
+    },
+    {
+      "hub_city": "Delhi",
+      "weather_condition": "Clear",
+      "deliveries": 2662,
+      "late_rate": 0.9214876033057852,
+      "avg_delay_mins": 26.84785875281743
+    },
+    {
+      "hub_city": "Delhi",
+      "weather_condition": "Fog",
+      "deliveries": 409,
+      "late_rate": 0.9853300733496333,
+      "avg_delay_mins": 50.02469437652812
+    },
+    {
+      "hub_city": "Delhi",
+      "weather_condition": "Heavy Traffic",
+      "deliveries": 939,
+      "late_rate": 0.9968051118210862,
+      "avg_delay_mins": 58.71682641107561
+    },
+    {
+      "hub_city": "Delhi",
+      "weather_condition": "Rain",
+      "deliveries": 1158,
+      "late_rate": 0.9861830742659758,
+      "avg_delay_mins": 44.16848013816926
+    },
+    {
+      "hub_city": "Delhi",
+      "weather_condition": "Unknown",
+      "deliveries": 100,
+      "late_rate": 0.9,
+      "avg_delay_mins": 31.739
+    },
+    {
+      "hub_city": "Hyderabad",
+      "weather_condition": "Clear",
+      "deliveries": 2189,
+      "late_rate": 0.8524440383736867,
+      "avg_delay_mins": 20.283234353586113
+    },
+    {
+      "hub_city": "Hyderabad",
+      "weather_condition": "Fog",
+      "deliveries": 348,
+      "late_rate": 0.985632183908046,
+      "avg_delay_mins": 44.436494252873565
+    },
+    {
+      "hub_city": "Hyderabad",
+      "weather_condition": "Heavy Traffic",
+      "deliveries": 748,
+      "late_rate": 0.9919786096256684,
+      "avg_delay_mins": 51.14331550802139
+    },
+    {
+      "hub_city": "Hyderabad",
+      "weather_condition": "Rain",
+      "deliveries": 933,
+      "late_rate": 0.9764201500535906,
+      "avg_delay_mins": 36.746730975348335
+    },
+    {
+      "hub_city": "Hyderabad",
+      "weather_condition": "Unknown",
+      "deliveries": 79,
+      "late_rate": 0.9113924050632911,
+      "avg_delay_mins": 42.24303797468354
+    },
+    {
+      "hub_city": "Mumbai",
+      "weather_condition": "Clear",
+      "deliveries": 2801,
+      "late_rate": 0.9357372367011781,
+      "avg_delay_mins": 30.02292038557658
+    },
+    {
+      "hub_city": "Mumbai",
+      "weather_condition": "Fog",
+      "deliveries": 408,
+      "late_rate": 0.9901960784313726,
+      "avg_delay_mins": 54.322303921568626
+    },
+    {
+      "hub_city": "Mumbai",
+      "weather_condition": "Heavy Traffic",
+      "deliveries": 976,
+      "late_rate": 0.9938524590163934,
+      "avg_delay_mins": 60.83391393442623
+    },
+    {
+      "hub_city": "Mumbai",
+      "weather_condition": "Rain",
+      "deliveries": 1168,
+      "late_rate": 0.9922945205479452,
+      "avg_delay_mins": 46.8181506849315
+    },
+    {
+      "hub_city": "Mumbai",
+      "weather_condition": "Unknown",
+      "deliveries": 101,
+      "late_rate": 0.9504950495049505,
+      "avg_delay_mins": 38.78019801980198
+    }
+  ],
+  "delay_correlations": {
+    "delay_mins": 1.0,
+    "actual_mins": 0.8102415376793813,
+    "sla_breach_cost": 0.7453525578020597,
+    "dispatch_hour": 0.10108907532042513,
+    "distance_km": 0.030444554159147166,
+    "order_value": -0.0017172252152846857,
+    "promised_mins": -0.04335275503874615
+  }
+}
